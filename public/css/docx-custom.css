@@ -1,0 +1,47 @@
+/* Hilangkan background abu-abu default */
+.docx {
+    background: #fff !important;   /* putih */
+    padding: 20px !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    line-height: 1.6 !important;
+}
+
+/* Styling untuk setiap halaman */
+.docx .docx-page {
+    background: #fff !important;   /* putih bersih */
+    box-shadow: none !important;   /* hilangkan efek bayangan */
+    margin: 10px auto !important;
+}
+
+.docx .docx-page:first-child {
+    margin-top: 0 !important;  /* hilangkan margin top halaman pertama */
+}
+
+/* Teks */
+.docx p {
+    margin-bottom: 10px !important;
+}
+
+/* Tabel */
+.docx table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    margin: 15px 0 !important;
+    font-size: 14px !important;
+}
+
+.docx table, 
+.docx th, 
+.docx td {
+    border: 1px solid #ccc !important;
+    padding: 8px !important;
+}
+
+/* Heading */
+.docx h1, 
+.docx h2, 
+.docx h3 {
+    font-weight: bold !important;
+    margin: 15px 0 10px !important;
+}
+
